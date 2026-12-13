@@ -1,0 +1,16 @@
+// testing file
+
+<?php
+    session_start();
+
+    if(!isset($_SESSION["user_id"])) {
+        header("Location: login.php");
+        exit;
+    }
+?>
+
+            <h1><?php echo "Welcome, " . $_SESSION["user_name"]; ?></h1>
+
+
+    "php.validate.executablePath": "C:\\Users\\hlato\\Software\\php-8.5.10-Win32-vs17-x64\\php.exe",
+    "phpserver.phpPath": "C:\\Users\\hlato\\Software\\php-8.5.10-Win32-vs17-x64\\php.exe",
